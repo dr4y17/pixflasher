@@ -1,0 +1,4 @@
+out/
+tests/work/
+*.ini
+*.log
